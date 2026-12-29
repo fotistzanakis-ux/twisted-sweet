@@ -1,0 +1,19 @@
+# Unused font families
+/fonts/Anton/
+/fonts/Poppins/
+
+# Unused Raleway font formats
+/fonts/Raleway/static/
+/fonts/Raleway/*.ttf
+/fonts/Raleway/README.txt
+
+# Unused logo versions
+/photos/twisted-sweet-horizontal-clean.png
+/photos/twisted-sweet-vertical-matched.png
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local editor settings
+.vscode/
